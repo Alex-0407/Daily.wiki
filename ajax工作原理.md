@@ -4,6 +4,7 @@ Ajax的原理简单来说通过XmlHttpRequest对象来向服务器发异步请�
 
 步就是从服务器获得请求数据。
  
+
 ajax原理和XmlHttpRequest对象
  
 　　Ajax的原理简单来说通过XmlHttpRequest对象来向服务器发异步请求，从服务器获得数据，然后用javascript来操作DOM而更新页面。这其中最关键
@@ -18,7 +19,7 @@ ajax原理和XmlHttpRequest对象
 
   　首先，我们先来看看XMLHttpRequest这个对象的属性。
 
-  　　它的属性有：
+  　它的属性有：
 
   　　onreadystatechange  每次状态改变所触发事件的事件处理程序。
 
@@ -53,8 +54,8 @@ ajax原理和XmlHttpRequest对象
    b、请求的url地址和传递的参数。
 
    c、传输方式，false为同步，true为异步。默认为true。如果是异步通信方式(true)，客户机就不等待服务器的响应；如果是同步方式(false)，客户机就要等到服务器返回消息后才去执行其他操作。我们需要根据实际需要来指定同步方式，在某些页面中，可能会发出多个请求，甚至是有组织有计划有队形大规模的高强度的request，而后一个是会覆盖前一个的，这个时候当然要指定同步方式。
-   
-    Send方法用来发送请求。
+
+    send方法用来发送请求。
  
 　　知道了XMLHttpRequest的工作流程，我们可以看出，XMLHttpRequest是完全用来向服务器发出一个请求的，它的作用也局限于此，但它的作用是整个ajax实现的关键，因为ajax无非是两个过程，发出请求和响应请求。并且它完全是一种客户端的技术。而XMLHttpRequest正是处理了服务器端和客户端通信的问题所以才会如此的重要。
 
