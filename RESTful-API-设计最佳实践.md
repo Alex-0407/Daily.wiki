@@ -1,3 +1,4 @@
+Welcome to the Daily wiki!
 
 Web API 近几年变得越来越火，而简洁的 API 设计在多后端系统交互应用中也变得尤为重要。通常，会使用 RESTful API 来作为我们的 Web API 。本文介绍了几种简洁 RESTful API 设计的最佳实践。
 
@@ -9,9 +10,6 @@ Web API 近几年变得越来越火，而简洁的 API 设计在多后端系统�
 
 不应该使用动词：
 
-1
-2
-3
 /getAllResources
 /createNewResource
 /deleteAllResources
@@ -19,26 +17,18 @@ GET 方法和查询参数不能改变资源状态
 
 如果要改变资源的状态，使用 PUT, POST 和 DELETE。下面是错误的用 GET 方法来修改 user 的状态：
 
-1
-2
 GET /users/711?activate 或
 GET /users/711/activate
 使用名词复数
 
 不要混淆名词的单复数。保持简单，只用复数名词定义所有资源。
 
-1
-2
-3
-4
 /cars 代替 /car
 /users 代替 /user
 /products 代替 /product
 /settings 代替 /setting
 使用子资源来表达资源间的关系
 
-1
-2
 GET /cars/711/drivers/  返回 711 号 car 的所有 driver 列表
 GET /cars/711/drivers/4 返回 711 号 car 的 4 号 driver
 使用 HTTP header 来序列化格式
