@@ -1,5 +1,5 @@
 Welcome to the Daily wiki!
-
+ 
     ajax原理和XmlHttpRequest对象
  
 　　 Ajax的原理简单来说通过XmlHttpRequest对象来向服务器发异步请求，从服务器获得数据，然后用javascript来操作DOM而更新页面。这其中最关键
