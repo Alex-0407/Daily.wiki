@@ -8,6 +8,7 @@ Web API 近几年变得越来越火，而简洁的 API 设计在多后端系统�
 
 ![](https://github.com/Alex-0407/Daily/blob/master/img/rest.png)
 
+
 不应该使用动词：
 
 /getAllResources
@@ -141,3 +142,5 @@ https://www.crummy.com/writing/speaking/2008-QCon/act3.html
 https://en.wikipedia.org/wiki/HATEOAS
 
 https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
+
+http://www.importnew.com/24372.html
