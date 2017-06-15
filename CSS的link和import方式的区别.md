@@ -17,9 +17,10 @@ XML/HTML代码
 
 　　区别3：link是XHTML标签，无兼容问题；@import是在CSS2.1提出的，低版本的浏览器不支持。
 
-　　区别4：ink支持使用Javascript控制DOM去改变样式；而@import不支持。
+　　区别4：link支持使用Javascript控制DOM去改变样式；而@import不支持。
 
 补充：@import最优写法
+
 @import的写法一般有下列几种：
 
 @import 'style.css' //Windows IE4/ NS4, Mac OS X IE5, Macintosh IE4/IE5/NS4不识别
@@ -27,4 +28,5 @@ XML/HTML代码
 @import url(style.css) //Windows NS4, Macintosh NS4不识别
 @import url('style.css') //Windows NS4, Mac OS X IE5, Macintosh IE4/IE5/NS4不识别
 @import url("style.css") //Windows NS4, Macintosh NS4不识别
+
 由上分析知道，@import url(style.css) 和@import url("style.css")是最优的选择，兼容的浏览器最多。从字节优化的角度来看@import url(style.css)最值得推荐。
