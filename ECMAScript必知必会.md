@@ -37,3 +37,26 @@ ECMA-262 把内置对象（built-in object）定义为“由 ECMAScript 实现�
 所有 BOM 和 DOM 对象都是宿主对象。
 
 在 ECMAScript 中，要掌握的最重要的概念之一是关键字 this 的用法，它用在对象的方法中。关键字 this 总是指向调用该方法的对象
+
+ECMAScript 拥有很多创建对象或类的方法
+
+动态原型方法的基本想法与混合的构造函数/原型方式相同，即在构造函数内定义非函数属性，而函数属性则利用原型属性定义。唯一的区别是赋予对象方法的位置。下面是用动态原型方法重写的 Car 类：
+
+function Car(sColor,iDoors,iMpg) {
+  this.color = sColor;
+  this.doors = iDoors;
+  this.mpg = iMpg;
+  this.drivers = new Array("Mike","John");
+  
+  if (typeof Car._initialized == "undefined") {
+    Car.prototype.showColor = function() {
+      alert(this.color);
+    };
+	
+    Car._initialized = true;
+  }
+}
+
+与经典方式不同，这种方式使用 new 运算符，使它看起来像真正的构造函数：
+
+var car = new Car();
